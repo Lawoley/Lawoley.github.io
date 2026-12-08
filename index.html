@@ -48,8 +48,10 @@ h2{font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercas
 .card p{color:var(--muted);font-size:.95rem}
 .work{display:grid;grid-template-columns:1fr;gap:16px}
 @media(min-width:700px){.work{grid-template-columns:1fr 1fr}}
-.work .card a{font-weight:700;text-decoration:none}
-.work .card a:hover{text-decoration:underline}
+.work a.card{display:block;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s}
+.work a.card:hover{border-color:var(--gold);box-shadow:0 8px 24px rgba(8,18,38,.10);transform:translateY(-2px)}
+.work .go{display:inline-block;margin-top:14px;font-weight:800;color:var(--navy2)}
+.work a.card:hover .go{text-decoration:underline}
 .tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
 .creds{list-style:none}
 .creds li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -94,7 +96,7 @@ footer{padding:28px 24px 44px;color:var(--muted);font-size:.88rem;text-align:cen
     <div class="grid">
       <div class="card">
         <h3>Civil Engineering</h3>
-        <p>Site supervision, drawings and measurement checks. AutoCAD, ProtaStructure and Revit.</p>
+        <p>Geotechnical research, site supervision, drawings and measurement checks. AutoCAD, ProtaStructure and Revit.</p>
       </div>
       <div class="card">
         <h3>Data Analytics</h3>
@@ -102,33 +104,50 @@ footer{padding:28px 24px 44px;color:var(--muted);font-size:.88rem;text-align:cen
       </div>
       <div class="card">
         <h3>Software &amp; Apps</h3>
-        <p>Practical apps and tools, from record-keeping to data products, built for real users.</p>
+        <p>Apps and tools for record-keeping, data products and everyday workflows.</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>Engineering</h2>
+    <div class="grid" style="grid-template-columns:1fr">
+      <div class="card">
+        <h3>Geotechnical research</h3>
+        <p>My final-year project improved lateritic soil for pavement subbase, using waste glass for mechanical stabilisation and rice husk ash with lime for chemical stabilisation through pozzolanic reactions.</p>
+      </div>
+      <div class="card">
+        <h3>Site experience — Gani-Ola Engineering Services Ltd, Abuja</h3>
+        <p>During industrial training I followed the day's site work and made sure it was done as instructed, checked work against drawings and measurements, worked directly with artisans and labourers, reported progress and problems to a senior engineer, and checked materials and workmanship. The work included reinforced concrete drainage channels and stamped concrete.</p>
       </div>
     </div>
   </section>
   <section>
     <h2>Selected work</h2>
     <div class="work">
-      <div class="card">
+      <a class="card" href="https://lawoley.github.io/skelekit-dev/">
         <span class="tag">Software</span>
-        <h3><a href="https://lawoley.github.io/skelekit-dev/">SkeleKit</a></h3>
+        <h3>SkeleKit</h3>
         <p>A kit that turns one file describing your records into a whole offline app. Exhibits: Konto, a trader's credit book, and ClassRegister, a school register. Built for Kiroween 2026.</p>
-      </div>
-      <div class="card">
+        <span class="go">View live demo →</span>
+      </a>
+      <a class="card" href="https://lawoley.github.io/lafiya/">
         <span class="tag">Software</span>
-        <h3><a href="https://lawoley.github.io/lafiya/">Lafiya</a></h3>
+        <h3>Lafiya</h3>
         <p>An offline-first record-keeping app, built as a portfolio project.</p>
-      </div>
-      <div class="card">
+        <span class="go">View live demo →</span>
+      </a>
+      <a class="card" href="https://github.com/Lawoley/Data-Analytics">
         <span class="tag">Data</span>
-        <h3><a href="https://github.com/Lawoley/Data-Analytics">Data Analytics Portfolio</a></h3>
+        <h3>Data Analytics Portfolio</h3>
         <p>SQL, Excel and Power BI projects, from cleaning and exploration to dashboards.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Engineering</span>
-        <h3>Final-Year Project</h3>
-        <p>Improving lateritic soil for pavement subbase using waste glass, rice husk ash and lime stabilisation.</p>
-      </div>
+        <span class="go">View on GitHub →</span>
+      </a>
+      <a class="card" href="https://github.com/Lawoley">
+        <span class="tag">Engineering · GitHub</span>
+        <h3>Final-Year Project &amp; More</h3>
+        <p>Improving lateritic soil for pavement subbase using waste glass, rice husk ash and lime stabilisation. More of my work is on GitHub.</p>
+        <span class="go">View GitHub profile →</span>
+      </a>
     </div>
   </section>
   <section>
