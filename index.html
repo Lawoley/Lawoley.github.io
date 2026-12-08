@@ -64,9 +64,34 @@ h2{font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercas
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .links a{color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:10px 18px;text-decoration:none;font-weight:700;font-size:.92rem}
 footer{padding:28px 24px 44px;color:var(--muted);font-size:.88rem;text-align:center}
+.nav{background:var(--navy);padding:16px 24px 0}
+.nav .wrap{display:flex;flex-wrap:wrap;gap:8px 22px}
+.nav a{color:#c7d2e0;text-decoration:none;font-size:.88rem;font-weight:700;letter-spacing:.04em}
+.nav a:hover{color:#fff;text-decoration:underline}
+section[id],.card[id]{scroll-margin-top:20px}
+.tests{margin-top:14px;color:var(--muted);font-size:.95rem}
+.tests strong{color:var(--ink)}
+.pavement{margin-top:20px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.layer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 16px;font-size:.92rem}
+.layer .lname{font-weight:800}
+.layer .lnote{color:inherit;opacity:.85}
+.layer-surface{background:#2b3440;color:#fff}
+.layer-base{background:#8a94a3;color:#10161f}
+.layer-subbase{background:#f3e2b3;color:#3a2c05;box-shadow:inset 4px 0 0 var(--gold)}
+.layer-subgrade{background:#cbb59a;color:#33261a}
+.pavement-cap{margin-top:10px;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a href="#work">Work</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow">Civil Engineering · Data · Software</p>
@@ -109,20 +134,28 @@ footer{padding:28px 24px 44px;color:var(--muted);font-size:.88rem;text-align:cen
       </div>
     </div>
   </section>
-  <section>
+  <section id="research">
     <h2>Engineering</h2>
     <div class="grid" style="grid-template-columns:1fr">
       <div class="card">
         <h3>Geotechnical research</h3>
         <p>My final-year project improved lateritic soil for pavement subbase, using waste glass for mechanical stabilisation and rice husk ash with lime for chemical stabilisation through pozzolanic reactions. Across 30 mixtures, the best overall blend was 15% glass, 4% lime and 4% rice husk ash, lifting unsoaked CBR from 6.9% untreated to 19.8%; the strongest mix reached 972 kPa UCS at 28 days.</p>
+        <p class="tests"><strong>Tests:</strong> Atterberg limits, specific gravity, UCS and CBR.</p>
+        <div class="pavement" role="img" aria-label="Pavement layers from top to bottom: surface course, base course, subbase highlighted, subgrade">
+          <div class="layer layer-surface"><span class="lname">Surface course</span></div>
+          <div class="layer layer-base"><span class="lname">Base course</span></div>
+          <div class="layer layer-subbase"><span class="lname">Subbase</span><span class="lnote">Lateritic soil with waste glass, rice husk ash and lime</span></div>
+          <div class="layer layer-subgrade"><span class="lname">Subgrade</span></div>
+        </div>
+        <p class="pavement-cap">My final-year project worked on the subbase layer.</p>
       </div>
-      <div class="card">
+      <div class="card" id="experience">
         <h3>Site experience — Gani-Ola Engineering Services Ltd, Abuja</h3>
         <p>During industrial training I followed the day's site work and made sure it was done as instructed, checked work against drawings and measurements, worked directly with artisans and labourers, reported progress and problems to a senior engineer, and checked materials and workmanship. The work included reinforced concrete drainage channels and stamped concrete.</p>
       </div>
     </div>
   </section>
-  <section>
+  <section id="work">
     <h2>Selected work</h2>
     <div class="work">
       <a class="card" href="https://lawoley.github.io/skelekit-dev/">
@@ -162,7 +195,7 @@ footer{padding:28px 24px 44px;color:var(--muted);font-size:.88rem;text-align:cen
       </a>
     </div>
   </section>
-  <section>
+  <section id="credentials">
     <h2>Credentials</h2>
     <ul class="creds">
       <li><span class="what">B.Eng Civil Engineering, First Class (4.63/5.00)</span><span class="where">FUTA · 2026</span></li>
@@ -172,7 +205,7 @@ footer{padding:28px 24px 44px;color:var(--muted);font-size:.88rem;text-align:cen
       <li><span class="what">Industrial Training</span><span class="where">Gani-Ola Engineering Services Ltd, Abuja</span></li>
     </ul>
   </section>
-  <section class="contact">
+  <section class="contact" id="contact">
     <h2>Contact</h2>
     <p>For engineering roles, data work, or an app for your business or school, email is best.</p>
     <div class="links">
