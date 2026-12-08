@@ -23,19 +23,19 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
 a{color:var(--navy2)}
-.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:64px 24px 56px}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:56px 24px 48px}
 .wrap{max-width:880px;margin:0 auto}
-.eyebrow{color:var(--gold);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.eyebrow{color:var(--gold);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
 h1{font-size:2.4rem;line-height:1.12;letter-spacing:-.02em;font-weight:800}
 h1 .gm{color:var(--gold);font-size:1.15rem;font-weight:700;letter-spacing:.04em;white-space:nowrap}
-.role{margin-top:18px;font-size:1.12rem;color:#c7d2e0;max-width:620px}
+.role{margin-top:16px;font-size:1.12rem;line-height:1.55;color:#c7d2e0;max-width:620px}
+.seeking{margin-top:10px;font-size:1rem;line-height:1.55;color:#c7d2e0;max-width:620px}
 .role strong{color:#fff}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.facts span{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600;color:#e8eef6}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:.95rem}
+.cta{margin-top:28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:700;text-decoration:none;font-size:.95rem;line-height:1}
 .btn-gold{background:var(--gold);color:#141003}
-.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.hero-links{margin-top:16px;line-height:1.5;font-size:.95rem;color:#c7d2e0}
+.hero-links a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 main{padding:48px 24px 8px}
 section{margin-bottom:44px}
 h2{font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
@@ -64,48 +64,35 @@ h2{font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercas
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .links a{color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:10px 18px;text-decoration:none;font-weight:700;font-size:.92rem}
 footer{padding:28px 24px 44px;color:var(--muted);font-size:.88rem;text-align:center}
-.nav{background:var(--navy);padding:16px 24px 0}
-.nav .wrap{display:flex;flex-wrap:wrap;gap:8px 22px}
-.nav a{color:#c7d2e0;text-decoration:none;font-size:.88rem;font-weight:700;letter-spacing:.04em}
-.nav a:hover{color:#fff;text-decoration:underline}
+.footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin-bottom:16px}
+.footer-nav a{color:var(--navy2);text-decoration:none;font-weight:700;font-size:.85rem;letter-spacing:.04em}
+.footer-nav a:hover{text-decoration:underline}
 section[id],.card[id]{scroll-margin-top:20px}
 .tests{margin-top:14px;color:var(--muted);font-size:.95rem}
 .tests strong{color:var(--ink)}
 .pavement{margin-top:20px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.layer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 16px;font-size:.92rem}
-.layer .lname{font-weight:800}
-.layer .lnote{color:inherit;opacity:.85}
-.layer-surface{background:#2b3440;color:#fff}
-.layer-base{background:#8a94a3;color:#10161f}
-.layer-subbase{background:#f3e2b3;color:#3a2c05;box-shadow:inset 4px 0 0 var(--gold)}
-.layer-subgrade{background:#cbb59a;color:#33261a}
+.layer{padding:6px 16px;font-size:.82rem;line-height:1.4}
+.layer .lname{font-weight:600;opacity:.75}
+.layer-surface{background:#454e5a;color:#e8edf2}
+.layer-base{background:#a7b0bc;color:#2a333f}
+.layer-subbase{background:#f3e2b3;color:#3a2c05;box-shadow:inset 4px 0 0 var(--gold);padding:14px 16px;font-size:.95rem}
+.layer-subbase .lname{font-weight:800;opacity:1}
+.layer-subbase .lnote{display:block;margin-top:2px;opacity:.9}
+.layer-subgrade{background:#d8c6ac;color:#4a3a28}
 .pavement-cap{margin-top:10px;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
-<nav class="nav" aria-label="Sections">
-  <div class="wrap">
-    <a href="#work">Work</a>
-    <a href="#research">Research</a>
-    <a href="#experience">Experience</a>
-    <a href="#credentials">Credentials</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow">Civil Engineering · Data · Software</p>
     <h1>AYODELE Joseph Olawole <span class="gm">GMNSE, GMNICE</span></h1>
     <p class="role">Civil Engineer and Data Analyst building software and applications that solve real-world problems.</p>
-    <p class="role" style="font-size:1rem;margin-top:12px">Open to graduate engineering and data analyst roles.</p>
-    <div class="facts">
-      <span>Nigeria</span>
-    </div>
+    <p class="seeking">Open to graduate engineering and data analyst roles.</p>
     <div class="cta">
       <a class="btn btn-gold" href="CV.pdf" download>Download CV (PDF)</a>
-      <a class="btn btn-ghost" href="mailto:ayodelejoseph272@gmail.com">Email me</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/joseph-ayodele-157939390">LinkedIn</a>
     </div>
+    <p class="hero-links"><a href="mailto:ayodelejoseph272@gmail.com">Email me</a> · <a href="https://www.linkedin.com/in/joseph-ayodele-157939390">LinkedIn</a></p>
   </div>
 </header>
 <main class="wrap">
@@ -216,6 +203,15 @@ section[id],.card[id]{scroll-margin-top:20px}
     </div>
   </section>
 </main>
-<footer>AYODELE Joseph Olawole, GMNSE, GMNICE · Nigeria</footer>
+<footer>
+  <nav class="footer-nav" aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  AYODELE Joseph Olawole, GMNSE, GMNICE · Nigeria
+</footer>
 </body>
 </html>
