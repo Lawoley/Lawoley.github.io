@@ -52,12 +52,10 @@ const secs=[...document.querySelectorAll('section')];
 const movers=[...document.querySelectorAll('section:not(:first-child) h2,section:not(:first-child) h3,section:not(:first-child) p,.dyn,.item,.creds li,img')];
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let queued=false;movers.forEach((el,i)=>el.style.setProperty('--d',i%6));
+function docTop(el){let y=0;while(el){y+=el.offsetTop;el=el.offsetParent}return y}
 function measure(){
-  document.body.classList.add('measuring');
-  movers.forEach(el=>{el.style.setProperty('--scrub','0px');el.style.opacity='1'});
-  secs.forEach(sec=>{const r=sec.getBoundingClientRect();sec._top=r.top+scrollY;sec._height=r.height});
-  movers.forEach(el=>{const r=el.getBoundingClientRect();el._top=r.top+scrollY;el._height=r.height});
-  document.body.classList.remove('measuring');
+  secs.forEach(sec=>{sec._top=docTop(sec);sec._height=sec.offsetHeight});
+  movers.forEach(el=>{el._top=docTop(el);el._height=el.offsetHeight});
   requestUpdate();
 }
 function progress(el){
@@ -85,5 +83,7 @@ function requestUpdate(){if(!queued){queued=true;requestAnimationFrame(update)}}
 addEventListener('scroll',requestUpdate,{passive:true});
 addEventListener('resize',measure);
 addEventListener('orientationchange',measure);
+addEventListener('load',measure);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(measure);
 measure();
 </script></body></html>
