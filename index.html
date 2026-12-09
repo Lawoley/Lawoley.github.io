@@ -85,7 +85,5 @@ function requestUpdate(){if(!queued){queued=true;requestAnimationFrame(update)}}
 addEventListener('scroll',requestUpdate,{passive:true});
 addEventListener('resize',measure);
 addEventListener('orientationchange',measure);
-addEventListener('load',measure);
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(measure);
 measure();
 </script></body></html>
